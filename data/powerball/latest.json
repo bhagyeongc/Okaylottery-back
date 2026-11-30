@@ -1,18 +1,18 @@
 {
   "game": "powerball",
-  "drawDate": "2026-11-29",
+  "drawDate": "2026-11-30",
   "numbers": [
-    23,
-    43,
-    57,
-    58,
-    68
+    1,
+    25,
+    38,
+    44,
+    67
   ],
-  "powerBall": 12,
+  "powerBall": 2,
   "powerPlay": 3,
   "jackpot": {
-    "estimated": 34000000,
-    "cash": 14400000,
+    "estimated": 51000000,
+    "cash": 21700000,
     "winners": 0
   },
   "prizeTiers": [
@@ -37,7 +37,7 @@
       "matchSpecial": false,
       "isJackpot": false,
       "winners": {
-        "base": 0,
+        "base": 1,
         "multiplier": 0
       },
       "prize": {
@@ -52,8 +52,8 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 6,
-        "multiplier": 3
+        "base": 2,
+        "multiplier": 2
       },
       "prize": {
         "base": 50000,
@@ -67,8 +67,8 @@
       "matchSpecial": false,
       "isJackpot": false,
       "winners": {
-        "base": 136,
-        "multiplier": 43
+        "base": 197,
+        "multiplier": 54
       },
       "prize": {
         "base": 100,
@@ -82,8 +82,8 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 416,
-        "multiplier": 136
+        "base": 433,
+        "multiplier": 162
       },
       "prize": {
         "base": 100,
@@ -97,8 +97,8 @@
       "matchSpecial": false,
       "isJackpot": false,
       "winners": {
-        "base": 9585,
-        "multiplier": 3410
+        "base": 12638,
+        "multiplier": 4172
       },
       "prize": {
         "base": 7,
@@ -112,8 +112,8 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 8601,
-        "multiplier": 2901
+        "base": 10328,
+        "multiplier": 3494
       },
       "prize": {
         "base": 7,
@@ -127,8 +127,8 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 68032,
-        "multiplier": 23707
+        "base": 81807,
+        "multiplier": 27660
       },
       "prize": {
         "base": 4,
@@ -142,8 +142,8 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 182627,
-        "multiplier": 64023
+        "base": 199789,
+        "multiplier": 67301
       },
       "prize": {
         "base": 4,
@@ -166,10 +166,10 @@
     {
       "title": "Match 5",
       "description": "$1 Million Winners",
-      "locations": "None"
+      "locations": "VA"
     }
   ],
-  "videoCode": "e9rRSR1iV84",
+  "videoCode": "5t90asNwNvk",
   "source": "powerball.com",
-  "fetchedAt": "2026-11-29T00:22:28.953Z"
+  "fetchedAt": "2026-11-30T01:12:37.488Z"
 }
