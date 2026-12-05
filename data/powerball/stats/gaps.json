@@ -4,690 +4,690 @@
       "current": 0,
       "max": 165,
       "history": [],
-      "appearances": 49,
-      "avgInterval": 16.63,
+      "appearances": 50,
+      "avgInterval": 16.32,
       "dueScore": 0
     },
     "2": {
-      "current": 30,
+      "current": 31,
       "max": 89,
       "history": [],
       "appearances": 60,
-      "avgInterval": 13.58,
-      "dueScore": 220.9
+      "avgInterval": 13.6,
+      "dueScore": 227.9
     },
     "3": {
-      "current": 23,
+      "current": 24,
       "max": 40,
       "history": [],
       "appearances": 73,
-      "avgInterval": 11.16,
-      "dueScore": 206
+      "avgInterval": 11.18,
+      "dueScore": 214.7
     },
     "4": {
-      "current": 2,
+      "current": 3,
       "max": 84,
       "history": [],
       "appearances": 79,
-      "avgInterval": 10.32,
-      "dueScore": 19.4
+      "avgInterval": 10.33,
+      "dueScore": 29
     },
     "5": {
-      "current": 10,
+      "current": 11,
       "max": 91,
       "history": [],
       "appearances": 60,
-      "avgInterval": 13.58,
-      "dueScore": 73.6
+      "avgInterval": 13.6,
+      "dueScore": 80.9
     },
     "6": {
-      "current": 61,
+      "current": 62,
       "max": 79,
       "history": [],
       "appearances": 60,
-      "avgInterval": 13.58,
-      "dueScore": 449.1
+      "avgInterval": 13.6,
+      "dueScore": 455.9
     },
     "7": {
-      "current": 7,
+      "current": 8,
       "max": 98,
       "history": [],
       "appearances": 54,
-      "avgInterval": 15.09,
-      "dueScore": 46.4
+      "avgInterval": 15.11,
+      "dueScore": 52.9
     },
     "8": {
-      "current": 19,
+      "current": 20,
       "max": 101,
       "history": [],
       "appearances": 49,
-      "avgInterval": 16.63,
-      "dueScore": 114.2
+      "avgInterval": 16.65,
+      "dueScore": 120.1
     },
     "9": {
-      "current": 7,
+      "current": 8,
       "max": 87,
       "history": [],
       "appearances": 62,
-      "avgInterval": 13.15,
-      "dueScore": 53.3
+      "avgInterval": 13.16,
+      "dueScore": 60.8
     },
     "10": {
-      "current": 89,
+      "current": 90,
       "max": 92,
       "history": [],
       "appearances": 41,
-      "avgInterval": 19.88,
-      "dueScore": 447.7
+      "avgInterval": 19.9,
+      "dueScore": 452.2
     },
     "11": {
-      "current": 33,
+      "current": 34,
       "max": 149,
       "history": [],
       "appearances": 62,
-      "avgInterval": 13.15,
-      "dueScore": 251
+      "avgInterval": 13.16,
+      "dueScore": 258.3
     },
     "12": {
-      "current": 45,
+      "current": 46,
       "max": 108,
       "history": [],
       "appearances": 56,
-      "avgInterval": 14.55,
-      "dueScore": 309.2
+      "avgInterval": 14.57,
+      "dueScore": 315.7
     },
     "13": {
-      "current": 21,
+      "current": 22,
       "max": 113,
       "history": [],
       "appearances": 48,
-      "avgInterval": 16.98,
-      "dueScore": 123.7
+      "avgInterval": 17,
+      "dueScore": 129.4
     },
     "14": {
-      "current": 54,
+      "current": 55,
       "max": 73,
       "history": [],
       "appearances": 57,
-      "avgInterval": 14.3,
-      "dueScore": 377.7
+      "avgInterval": 14.32,
+      "dueScore": 384.2
     },
     "15": {
-      "current": 26,
+      "current": 27,
       "max": 119,
       "history": [],
       "appearances": 48,
-      "avgInterval": 16.98,
-      "dueScore": 153.1
+      "avgInterval": 17,
+      "dueScore": 158.8
     },
     "16": {
-      "current": 33,
+      "current": 34,
       "max": 56,
       "history": [],
       "appearances": 66,
-      "avgInterval": 12.35,
-      "dueScore": 267.2
+      "avgInterval": 12.36,
+      "dueScore": 275
     },
     "17": {
-      "current": 14,
+      "current": 15,
       "max": 93,
       "history": [],
       "appearances": 56,
-      "avgInterval": 14.55,
-      "dueScore": 96.2
+      "avgInterval": 14.57,
+      "dueScore": 102.9
     },
     "18": {
-      "current": 12,
+      "current": 13,
       "max": 67,
       "history": [],
       "appearances": 70,
-      "avgInterval": 11.64,
-      "dueScore": 103.1
+      "avgInterval": 11.66,
+      "dueScore": 111.5
     },
     "19": {
-      "current": 38,
+      "current": 39,
       "max": 75,
       "history": [],
       "appearances": 61,
-      "avgInterval": 13.36,
-      "dueScore": 284.4
+      "avgInterval": 13.38,
+      "dueScore": 291.5
     },
     "20": {
-      "current": 78,
+      "current": 79,
       "max": 94,
       "history": [],
       "appearances": 44,
-      "avgInterval": 18.52,
-      "dueScore": 421.1
+      "avgInterval": 18.55,
+      "dueScore": 426
     },
     "21": {
-      "current": 40,
+      "current": 41,
       "max": 80,
       "history": [],
       "appearances": 82,
-      "avgInterval": 9.94,
-      "dueScore": 402.5
+      "avgInterval": 9.95,
+      "dueScore": 412
     },
     "22": {
-      "current": 50,
+      "current": 51,
       "max": 80,
       "history": [],
       "appearances": 38,
-      "avgInterval": 21.45,
-      "dueScore": 233.1
+      "avgInterval": 21.47,
+      "dueScore": 237.5
     },
     "23": {
-      "current": 4,
+      "current": 5,
       "max": 185,
       "history": [],
       "appearances": 60,
-      "avgInterval": 13.58,
-      "dueScore": 29.4
+      "avgInterval": 13.6,
+      "dueScore": 36.8
     },
     "24": {
-      "current": 45,
+      "current": 46,
       "max": 79,
       "history": [],
       "appearances": 68,
-      "avgInterval": 11.99,
-      "dueScore": 375.5
+      "avgInterval": 12,
+      "dueScore": 383.3
     },
     "25": {
-      "current": 3,
+      "current": 4,
       "max": 71,
       "history": [],
       "appearances": 52,
-      "avgInterval": 15.67,
-      "dueScore": 19.1
+      "avgInterval": 15.69,
+      "dueScore": 25.5
     },
     "26": {
-      "current": 36,
+      "current": 37,
       "max": 144,
       "history": [],
       "appearances": 51,
-      "avgInterval": 15.98,
-      "dueScore": 225.3
+      "avgInterval": 16,
+      "dueScore": 231.3
     },
     "27": {
-      "current": 7,
+      "current": 8,
       "max": 98,
       "history": [],
       "appearances": 70,
-      "avgInterval": 11.64,
-      "dueScore": 60.1
+      "avgInterval": 11.66,
+      "dueScore": 68.6
     },
     "28": {
       "current": 0,
       "max": 70,
       "history": [],
-      "appearances": 69,
-      "avgInterval": 11.81,
+      "appearances": 70,
+      "avgInterval": 11.66,
       "dueScore": 0
     },
     "29": {
-      "current": 10,
+      "current": 11,
       "max": 74,
       "history": [],
       "appearances": 61,
-      "avgInterval": 13.36,
-      "dueScore": 74.8
+      "avgInterval": 13.38,
+      "dueScore": 82.2
     },
     "30": {
-      "current": 68,
-      "max": 68,
+      "current": 69,
+      "max": 69,
       "history": [],
       "appearances": 61,
-      "avgInterval": 13.36,
-      "dueScore": 509
+      "avgInterval": 13.38,
+      "dueScore": 515.8
     },
     "31": {
-      "current": 12,
+      "current": 13,
       "max": 70,
       "history": [],
       "appearances": 64,
-      "avgInterval": 12.73,
-      "dueScore": 94.2
+      "avgInterval": 12.75,
+      "dueScore": 102
     },
     "32": {
-      "current": 2,
+      "current": 3,
       "max": 130,
       "history": [],
       "appearances": 50,
-      "avgInterval": 16.3,
-      "dueScore": 12.3
+      "avgInterval": 16.32,
+      "dueScore": 18.4
     },
     "33": {
-      "current": 10,
+      "current": 11,
       "max": 117,
       "history": [],
       "appearances": 66,
-      "avgInterval": 12.35,
-      "dueScore": 81
+      "avgInterval": 12.36,
+      "dueScore": 89
     },
     "34": {
       "current": 0,
       "max": 125,
       "history": [],
-      "appearances": 53,
-      "avgInterval": 15.38,
+      "appearances": 54,
+      "avgInterval": 15.11,
       "dueScore": 0
     },
     "35": {
-      "current": 14,
+      "current": 15,
       "max": 68,
       "history": [],
       "appearances": 56,
-      "avgInterval": 14.55,
-      "dueScore": 96.2
+      "avgInterval": 14.57,
+      "dueScore": 102.9
     },
     "36": {
-      "current": 10,
+      "current": 11,
       "max": 72,
       "history": [],
       "appearances": 64,
-      "avgInterval": 12.73,
-      "dueScore": 78.5
+      "avgInterval": 12.75,
+      "dueScore": 86.3
     },
     "37": {
-      "current": 23,
+      "current": 24,
       "max": 58,
       "history": [],
       "appearances": 60,
-      "avgInterval": 13.58,
-      "dueScore": 169.3
+      "avgInterval": 13.6,
+      "dueScore": 176.5
     },
     "38": {
-      "current": 3,
+      "current": 4,
       "max": 59,
       "history": [],
       "appearances": 57,
-      "avgInterval": 14.3,
-      "dueScore": 21
+      "avgInterval": 14.32,
+      "dueScore": 27.9
     },
     "39": {
       "current": 0,
       "max": 91,
       "history": [],
-      "appearances": 48,
-      "avgInterval": 16.98,
+      "appearances": 49,
+      "avgInterval": 16.65,
       "dueScore": 0
     },
     "40": {
-      "current": 7,
+      "current": 8,
       "max": 91,
       "history": [],
       "appearances": 60,
-      "avgInterval": 13.58,
-      "dueScore": 51.5
+      "avgInterval": 13.6,
+      "dueScore": 58.8
     },
     "41": {
-      "current": 21,
+      "current": 22,
       "max": 87,
       "history": [],
       "appearances": 43,
-      "avgInterval": 18.95,
-      "dueScore": 110.8
+      "avgInterval": 18.98,
+      "dueScore": 115.9
     },
     "42": {
-      "current": 19,
+      "current": 20,
       "max": 89,
       "history": [],
       "appearances": 67,
-      "avgInterval": 12.16,
-      "dueScore": 156.2
+      "avgInterval": 12.18,
+      "dueScore": 164.2
     },
     "43": {
-      "current": 4,
+      "current": 5,
       "max": 131,
       "history": [],
       "appearances": 65,
-      "avgInterval": 12.54,
-      "dueScore": 31.9
+      "avgInterval": 12.55,
+      "dueScore": 39.8
     },
     "44": {
       "current": 0,
       "max": 155,
       "history": [],
-      "appearances": 70,
-      "avgInterval": 11.64,
+      "appearances": 71,
+      "avgInterval": 11.49,
       "dueScore": 0
     },
     "45": {
-      "current": 10,
+      "current": 11,
       "max": 91,
       "history": [],
       "appearances": 56,
-      "avgInterval": 14.55,
-      "dueScore": 68.7
+      "avgInterval": 14.57,
+      "dueScore": 75.5
     },
     "46": {
-      "current": 47,
+      "current": 48,
       "max": 77,
       "history": [],
       "appearances": 46,
-      "avgInterval": 17.72,
-      "dueScore": 265.3
+      "avgInterval": 17.74,
+      "dueScore": 270.6
     },
     "47": {
-      "current": 33,
+      "current": 34,
       "max": 75,
       "history": [],
       "appearances": 64,
-      "avgInterval": 12.73,
-      "dueScore": 259.1
+      "avgInterval": 12.75,
+      "dueScore": 266.7
     },
     "48": {
-      "current": 14,
+      "current": 15,
       "max": 89,
       "history": [],
       "appearances": 56,
-      "avgInterval": 14.55,
-      "dueScore": 96.2
+      "avgInterval": 14.57,
+      "dueScore": 102.9
     },
     "49": {
-      "current": 16,
+      "current": 17,
       "max": 70,
       "history": [],
       "appearances": 53,
-      "avgInterval": 15.38,
-      "dueScore": 104
+      "avgInterval": 15.4,
+      "dueScore": 110.4
     },
     "50": {
-      "current": 30,
+      "current": 31,
       "max": 89,
       "history": [],
       "appearances": 64,
-      "avgInterval": 12.73,
-      "dueScore": 235.6
+      "avgInterval": 12.75,
+      "dueScore": 243.1
     },
     "51": {
-      "current": 2,
+      "current": 3,
       "max": 133,
       "history": [],
       "appearances": 60,
-      "avgInterval": 13.58,
-      "dueScore": 14.7
+      "avgInterval": 13.6,
+      "dueScore": 22.1
     },
     "52": {
-      "current": 66,
+      "current": 67,
       "max": 117,
       "history": [],
       "appearances": 70,
-      "avgInterval": 11.64,
-      "dueScore": 566.9
+      "avgInterval": 11.66,
+      "dueScore": 574.8
     },
     "53": {
-      "current": 26,
+      "current": 27,
       "max": 77,
       "history": [],
       "appearances": 61,
-      "avgInterval": 13.36,
-      "dueScore": 194.6
+      "avgInterval": 13.38,
+      "dueScore": 201.8
     },
     "54": {
-      "current": 36,
+      "current": 37,
       "max": 145,
       "history": [],
       "appearances": 53,
-      "avgInterval": 15.38,
-      "dueScore": 234.1
+      "avgInterval": 15.4,
+      "dueScore": 240.3
     },
     "55": {
-      "current": 38,
+      "current": 39,
       "max": 85,
       "history": [],
       "appearances": 58,
-      "avgInterval": 14.05,
-      "dueScore": 270.4
+      "avgInterval": 14.07,
+      "dueScore": 277.2
     },
     "56": {
-      "current": 23,
+      "current": 24,
       "max": 82,
       "history": [],
       "appearances": 59,
-      "avgInterval": 13.81,
-      "dueScore": 166.5
+      "avgInterval": 13.83,
+      "dueScore": 173.5
     },
     "57": {
-      "current": 4,
+      "current": 5,
       "max": 70,
       "history": [],
       "appearances": 65,
-      "avgInterval": 12.54,
-      "dueScore": 31.9
+      "avgInterval": 12.55,
+      "dueScore": 39.8
     },
     "58": {
-      "current": 4,
+      "current": 5,
       "max": 79,
       "history": [],
       "appearances": 75,
-      "avgInterval": 10.87,
-      "dueScore": 36.8
+      "avgInterval": 10.88,
+      "dueScore": 46
     },
     "59": {
-      "current": 58,
+      "current": 59,
       "max": 73,
       "history": [],
       "appearances": 59,
-      "avgInterval": 13.81,
-      "dueScore": 419.9
+      "avgInterval": 13.83,
+      "dueScore": 426.6
     },
     "60": {
-      "current": 14,
+      "current": 15,
       "max": 81,
       "history": [],
       "appearances": 58,
-      "avgInterval": 14.05,
-      "dueScore": 99.6
+      "avgInterval": 14.07,
+      "dueScore": 106.6
     },
     "61": {
-      "current": 23,
+      "current": 24,
       "max": 61,
       "history": [],
       "appearances": 59,
-      "avgInterval": 13.81,
-      "dueScore": 166.5
+      "avgInterval": 13.83,
+      "dueScore": 173.5
     },
     "62": {
-      "current": 12,
+      "current": 13,
       "max": 80,
       "history": [],
       "appearances": 51,
-      "avgInterval": 15.98,
-      "dueScore": 75.1
+      "avgInterval": 16,
+      "dueScore": 81.3
     },
     "63": {
-      "current": 108,
-      "max": 108,
+      "current": 109,
+      "max": 109,
       "history": [],
       "appearances": 59,
-      "avgInterval": 13.81,
-      "dueScore": 781.8
+      "avgInterval": 13.83,
+      "dueScore": 788.1
     },
     "64": {
-      "current": 28,
+      "current": 29,
       "max": 63,
       "history": [],
       "appearances": 85,
-      "avgInterval": 9.59,
-      "dueScore": 292
+      "avgInterval": 9.6,
+      "dueScore": 302.1
     },
     "65": {
-      "current": 54,
+      "current": 55,
       "max": 68,
       "history": [],
       "appearances": 55,
-      "avgInterval": 14.82,
-      "dueScore": 364.4
+      "avgInterval": 14.84,
+      "dueScore": 370.7
     },
     "66": {
-      "current": 28,
+      "current": 29,
       "max": 91,
       "history": [],
       "appearances": 56,
-      "avgInterval": 14.55,
-      "dueScore": 192.4
+      "avgInterval": 14.57,
+      "dueScore": 199
     },
     "67": {
-      "current": 3,
+      "current": 4,
       "max": 156,
       "history": [],
       "appearances": 53,
-      "avgInterval": 15.38,
-      "dueScore": 19.5
+      "avgInterval": 15.4,
+      "dueScore": 26
     },
     "68": {
-      "current": 2,
+      "current": 3,
       "max": 67,
       "history": [],
       "appearances": 56,
-      "avgInterval": 14.55,
-      "dueScore": 13.7
+      "avgInterval": 14.57,
+      "dueScore": 20.6
     },
     "69": {
-      "current": 14,
+      "current": 15,
       "max": 105,
       "history": [],
       "appearances": 54,
-      "avgInterval": 15.09,
-      "dueScore": 92.8
+      "avgInterval": 15.11,
+      "dueScore": 99.3
     }
   },
   "ranking": [
     {
       "num": 63,
-      "current": 108,
-      "max": 108,
+      "current": 109,
+      "max": 109,
       "history": [],
       "appearances": 59,
-      "avgInterval": 13.81,
-      "dueScore": 781.8
+      "avgInterval": 13.83,
+      "dueScore": 788.1
     },
     {
       "num": 52,
-      "current": 66,
+      "current": 67,
       "max": 117,
       "history": [],
       "appearances": 70,
-      "avgInterval": 11.64,
-      "dueScore": 566.9
+      "avgInterval": 11.66,
+      "dueScore": 574.8
     },
     {
       "num": 30,
-      "current": 68,
-      "max": 68,
+      "current": 69,
+      "max": 69,
       "history": [],
       "appearances": 61,
-      "avgInterval": 13.36,
-      "dueScore": 509
+      "avgInterval": 13.38,
+      "dueScore": 515.8
     },
     {
       "num": 6,
-      "current": 61,
+      "current": 62,
       "max": 79,
       "history": [],
       "appearances": 60,
-      "avgInterval": 13.58,
-      "dueScore": 449.1
+      "avgInterval": 13.6,
+      "dueScore": 455.9
     },
     {
       "num": 10,
-      "current": 89,
+      "current": 90,
       "max": 92,
       "history": [],
       "appearances": 41,
-      "avgInterval": 19.88,
-      "dueScore": 447.7
-    },
-    {
-      "num": 20,
-      "current": 78,
-      "max": 94,
-      "history": [],
-      "appearances": 44,
-      "avgInterval": 18.52,
-      "dueScore": 421.1
+      "avgInterval": 19.9,
+      "dueScore": 452.2
     },
     {
       "num": 59,
-      "current": 58,
+      "current": 59,
       "max": 73,
       "history": [],
       "appearances": 59,
-      "avgInterval": 13.81,
-      "dueScore": 419.9
+      "avgInterval": 13.83,
+      "dueScore": 426.6
+    },
+    {
+      "num": 20,
+      "current": 79,
+      "max": 94,
+      "history": [],
+      "appearances": 44,
+      "avgInterval": 18.55,
+      "dueScore": 426
     },
     {
       "num": 21,
-      "current": 40,
+      "current": 41,
       "max": 80,
       "history": [],
       "appearances": 82,
-      "avgInterval": 9.94,
-      "dueScore": 402.5
+      "avgInterval": 9.95,
+      "dueScore": 412
     },
     {
       "num": 14,
-      "current": 54,
+      "current": 55,
       "max": 73,
       "history": [],
       "appearances": 57,
-      "avgInterval": 14.3,
-      "dueScore": 377.7
+      "avgInterval": 14.32,
+      "dueScore": 384.2
     },
     {
       "num": 24,
-      "current": 45,
+      "current": 46,
       "max": 79,
       "history": [],
       "appearances": 68,
-      "avgInterval": 11.99,
-      "dueScore": 375.5
+      "avgInterval": 12,
+      "dueScore": 383.3
     },
     {
       "num": 65,
-      "current": 54,
+      "current": 55,
       "max": 68,
       "history": [],
       "appearances": 55,
-      "avgInterval": 14.82,
-      "dueScore": 364.4
+      "avgInterval": 14.84,
+      "dueScore": 370.7
     },
     {
       "num": 12,
-      "current": 45,
+      "current": 46,
       "max": 108,
       "history": [],
       "appearances": 56,
-      "avgInterval": 14.55,
-      "dueScore": 309.2
+      "avgInterval": 14.57,
+      "dueScore": 315.7
     },
     {
       "num": 64,
-      "current": 28,
+      "current": 29,
       "max": 63,
       "history": [],
       "appearances": 85,
-      "avgInterval": 9.59,
-      "dueScore": 292
+      "avgInterval": 9.6,
+      "dueScore": 302.1
     },
     {
       "num": 19,
-      "current": 38,
+      "current": 39,
       "max": 75,
       "history": [],
       "appearances": 61,
-      "avgInterval": 13.36,
-      "dueScore": 284.4
+      "avgInterval": 13.38,
+      "dueScore": 291.5
     },
     {
       "num": 55,
-      "current": 38,
+      "current": 39,
       "max": 85,
       "history": [],
       "appearances": 58,
-      "avgInterval": 14.05,
-      "dueScore": 270.4
+      "avgInterval": 14.07,
+      "dueScore": 277.2
     }
   ]
 }
