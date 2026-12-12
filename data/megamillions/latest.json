@@ -1,24 +1,24 @@
 {
   "game": "megamillions",
-  "drawDate": "2026-12-08",
+  "drawDate": "2026-12-11",
   "numbers": [
-    29,
-    32,
-    42,
-    45,
-    57
+    10,
+    19,
+    33,
+    40,
+    41
   ],
-  "megaBall": 15,
+  "megaBall": 1,
   "megaplier": -1,
   "jackpot": {
-    "estimated": 781000000,
-    "cash": 328000000,
-    "strValue": "$781 Million"
+    "estimated": 50000000,
+    "cash": 20900000,
+    "strValue": "$50 Million"
   },
   "prizeTiers": [
     {
       "prize": "Jackpot",
-      "winners": 1,
+      "winners": 0,
       "multiplierWinners": 0,
       "tier": 0
     },
@@ -31,50 +31,50 @@
     {
       "prize": "$10,000",
       "winners": 0,
-      "multiplierWinners": 10,
+      "multiplierWinners": 8,
       "tier": 2
     },
     {
       "prize": "$599",
       "winners": 0,
-      "multiplierWinners": 270,
+      "multiplierWinners": 125,
       "tier": 3
     },
     {
       "prize": "$200",
       "winners": 0,
-      "multiplierWinners": 718,
+      "multiplierWinners": 320,
       "tier": 4
     },
     {
       "prize": "$10",
       "winners": 0,
-      "multiplierWinners": 18209,
+      "multiplierWinners": 7927,
       "tier": 5
     },
     {
       "prize": "$10",
       "winners": 0,
-      "multiplierWinners": 15910,
+      "multiplierWinners": 6580,
       "tier": 6
     },
     {
       "prize": "$4",
       "winners": 0,
-      "multiplierWinners": 128398,
+      "multiplierWinners": 48920,
       "tier": 7
     },
     {
       "prize": "$2",
       "winners": 0,
-      "multiplierWinners": 320942,
+      "multiplierWinners": 113636,
       "tier": 8
     }
   ],
   "winners": [
     {
       "prize": "Jackpot",
-      "winners": 1,
+      "winners": 0,
       "multiplierWinners": 0,
       "tier": 0
     },
@@ -87,43 +87,43 @@
     {
       "prize": "$10,000",
       "winners": 0,
-      "multiplierWinners": 10,
+      "multiplierWinners": 8,
       "tier": 2
     },
     {
       "prize": "$599",
       "winners": 0,
-      "multiplierWinners": 270,
+      "multiplierWinners": 125,
       "tier": 3
     },
     {
       "prize": "$200",
       "winners": 0,
-      "multiplierWinners": 718,
+      "multiplierWinners": 320,
       "tier": 4
     },
     {
       "prize": "$10",
       "winners": 0,
-      "multiplierWinners": 18209,
+      "multiplierWinners": 7927,
       "tier": 5
     },
     {
       "prize": "$10",
       "winners": 0,
-      "multiplierWinners": 15910,
+      "multiplierWinners": 6580,
       "tier": 6
     },
     {
       "prize": "$4",
       "winners": 0,
-      "multiplierWinners": 128398,
+      "multiplierWinners": 48920,
       "tier": 7
     },
     {
       "prize": "$2",
       "winners": 0,
-      "multiplierWinners": 320942,
+      "multiplierWinners": 113636,
       "tier": 8
     }
   ],
@@ -139,7 +139,7 @@
       "locations": ""
     }
   ],
-  "videoCode": "cFUl-SkdKV8",
+  "videoCode": "Rxd0Ou94qiw",
   "source": "megamillions.com",
-  "fetchedAt": "2026-12-09T21:56:57.094Z"
+  "fetchedAt": "2026-12-12T22:52:29.974Z"
 }
