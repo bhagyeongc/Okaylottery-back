@@ -1,18 +1,18 @@
 {
   "game": "powerball",
-  "drawDate": "2026-12-19",
+  "drawDate": "2026-12-20",
   "numbers": [
-    1,
-    12,
-    15,
-    28,
-    67
+    6,
+    50,
+    54,
+    58,
+    66
   ],
-  "powerBall": 16,
+  "powerBall": 25,
   "powerPlay": 2,
   "jackpot": {
-    "estimated": 44000000,
-    "cash": 18700000,
+    "estimated": 64000000,
+    "cash": 26800000,
     "winners": 0
   },
   "prizeTiers": [
@@ -52,8 +52,8 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 3,
-        "multiplier": 4
+        "base": 8,
+        "multiplier": 2
       },
       "prize": {
         "base": 50000,
@@ -67,8 +67,8 @@
       "matchSpecial": false,
       "isJackpot": false,
       "winners": {
-        "base": 200,
-        "multiplier": 81
+        "base": 201,
+        "multiplier": 69
       },
       "prize": {
         "base": 100,
@@ -82,8 +82,8 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 453,
-        "multiplier": 146
+        "base": 501,
+        "multiplier": 161
       },
       "prize": {
         "base": 100,
@@ -97,8 +97,8 @@
       "matchSpecial": false,
       "isJackpot": false,
       "winners": {
-        "base": 12476,
-        "multiplier": 4622
+        "base": 13050,
+        "multiplier": 4218
       },
       "prize": {
         "base": 7,
@@ -112,8 +112,8 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 8592,
-        "multiplier": 2915
+        "base": 11141,
+        "multiplier": 3617
       },
       "prize": {
         "base": 7,
@@ -127,8 +127,8 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 62293,
-        "multiplier": 21540
+        "base": 90254,
+        "multiplier": 29201
       },
       "prize": {
         "base": 4,
@@ -142,8 +142,8 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 141608,
-        "multiplier": 49527
+        "base": 227233,
+        "multiplier": 75146
       },
       "prize": {
         "base": 4,
@@ -169,7 +169,7 @@
       "locations": "None"
     }
   ],
-  "videoCode": "pDuiIIIy2rk",
+  "videoCode": "880142hMAGg",
   "source": "powerball.com",
-  "fetchedAt": "2026-12-19T13:02:37.385Z"
+  "fetchedAt": "2026-12-20T13:08:53.317Z"
 }
