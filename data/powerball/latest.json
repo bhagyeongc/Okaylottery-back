@@ -1,6 +1,6 @@
 {
   "game": "powerball",
-  "drawDate": "2026-12-20",
+  "drawDate": "2026-12-21",
   "numbers": [
     6,
     50,
@@ -171,5 +171,5 @@
   ],
   "videoCode": "880142hMAGg",
   "source": "powerball.com",
-  "fetchedAt": "2026-12-20T13:08:53.317Z"
+  "fetchedAt": "2026-12-21T16:45:41.097Z"
 }
