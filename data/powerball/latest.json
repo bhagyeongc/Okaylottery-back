@@ -1,18 +1,18 @@
 {
   "game": "powerball",
-  "drawDate": "2026-12-23",
+  "drawDate": "2026-12-24",
   "numbers": [
-    3,
-    6,
-    10,
-    28,
-    52
+    31,
+    41,
+    46,
+    55,
+    64
   ],
-  "powerBall": 8,
-  "powerPlay": 10,
+  "powerBall": 19,
+  "powerPlay": 2,
   "jackpot": {
-    "estimated": 77000000,
-    "cash": 32400000,
+    "estimated": 94000000,
+    "cash": 39600000,
     "winners": 0
   },
   "prizeTiers": [
@@ -37,8 +37,8 @@
       "matchSpecial": false,
       "isJackpot": false,
       "winners": {
-        "base": 1,
-        "multiplier": 1
+        "base": 0,
+        "multiplier": 0
       },
       "prize": {
         "base": 1000000,
@@ -52,12 +52,12 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 12,
+        "base": 7,
         "multiplier": 1
       },
       "prize": {
         "base": 50000,
-        "multiplier": 500000
+        "multiplier": 100000
       },
       "odds": 913129
     },
@@ -67,12 +67,12 @@
       "matchSpecial": false,
       "isJackpot": false,
       "winners": {
-        "base": 287,
-        "multiplier": 107
+        "base": 166,
+        "multiplier": 47
       },
       "prize": {
         "base": 100,
-        "multiplier": 1000
+        "multiplier": 200
       },
       "odds": 36525
     },
@@ -82,12 +82,12 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 607,
-        "multiplier": 232
+        "base": 487,
+        "multiplier": 170
       },
       "prize": {
         "base": 100,
-        "multiplier": 1000
+        "multiplier": 200
       },
       "odds": 14494
     },
@@ -97,12 +97,12 @@
       "matchSpecial": false,
       "isJackpot": false,
       "winners": {
-        "base": 15398,
-        "multiplier": 5900
+        "base": 11874,
+        "multiplier": 3894
       },
       "prize": {
         "base": 7,
-        "multiplier": 70
+        "multiplier": 14
       },
       "odds": 579
     },
@@ -112,12 +112,12 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 10861,
-        "multiplier": 3838
+        "base": 10283,
+        "multiplier": 3314
       },
       "prize": {
         "base": 7,
-        "multiplier": 70
+        "multiplier": 14
       },
       "odds": 701
     },
@@ -127,12 +127,12 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 71679,
-        "multiplier": 25052
+        "base": 82501,
+        "multiplier": 26800
       },
       "prize": {
         "base": 4,
-        "multiplier": 40
+        "multiplier": 8
       },
       "odds": 92
     },
@@ -142,12 +142,12 @@
       "matchSpecial": true,
       "isJackpot": false,
       "winners": {
-        "base": 156427,
-        "multiplier": 54162
+        "base": 212589,
+        "multiplier": 70731
       },
       "prize": {
         "base": 4,
-        "multiplier": 40
+        "multiplier": 8
       },
       "odds": 38
     }
@@ -161,15 +161,15 @@
     {
       "title": "Match 5 + Power Play",
       "description": "$2 Million Winners",
-      "locations": "NC"
+      "locations": "None"
     },
     {
       "title": "Match 5",
       "description": "$1 Million Winners",
-      "locations": "MN"
+      "locations": "None"
     }
   ],
-  "videoCode": "m44fA7lh9-U",
+  "videoCode": "ohA8HmQk0SE",
   "source": "powerball.com",
-  "fetchedAt": "2026-12-23T14:44:27.610Z"
+  "fetchedAt": "2026-12-24T14:44:51.450Z"
 }
